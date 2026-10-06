@@ -1,0 +1,43 @@
+name: bahbashin
+description: تطبيق بهبشين - خدمات مجتمعية لقرية بهبشين
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.6.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  intl: any
+  provider: ^6.1.2
+  dio: ^5.4.0
+  shared_preferences: ^2.2.3
+  cached_network_image: ^3.3.1
+  image_picker: ^1.1.0
+  url_launcher: ^6.2.6
+
+dependency_overrides:
+  # نسخة بدون بلوجن jni (native code محتاج NDK حقيقي للبناء)
+  path_provider_android: 2.2.16
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+
+  fonts:
+    - family: Tajawal
+      fonts:
+        - asset: assets/fonts/Tajawal-Regular.ttf
+        - asset: assets/fonts/Tajawal-Medium.ttf
+          weight: 500
+        - asset: assets/fonts/Tajawal-Bold.ttf
+          weight: 700
+        - asset: assets/fonts/Tajawal-ExtraBold.ttf
+          weight: 800
